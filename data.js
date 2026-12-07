@@ -2,7 +2,7 @@
  * Datos del ranking — generado por HaloBackend (no editar a mano).
  */
 const SQUAD_DATA = {
-  "lastUpdated": "2026-12-07T04:48:19.461Z",
+  "lastUpdated": "2026-12-07T05:06:48.044Z",
   "activeSeasonId": 2,
   "season": "Temporada 2 — desde 1 oct 2026",
   "players": [
@@ -10,31 +10,31 @@ const SQUAD_DATA = {
       "id": 1,
       "name": "tagoras5268",
       "rank": 1,
-      "points": 592
+      "points": 602
     },
     {
       "id": 2,
       "name": "Gargolaa6235",
       "rank": 2,
-      "points": 342
+      "points": 350
     },
     {
       "id": 3,
       "name": "Andrei2589",
       "rank": 3,
-      "points": 316
+      "points": 318
     },
     {
       "id": 4,
       "name": "Kairos5404",
       "rank": 4,
-      "points": 204
+      "points": 208
     },
     {
       "id": 5,
       "name": "ESPECTRO5118",
       "rank": 5,
-      "points": 181
+      "points": 187
     },
     {
       "id": 6,
@@ -52,7 +52,7 @@ const SQUAD_DATA = {
       "id": 8,
       "name": "ArgonautaElite1",
       "rank": 8,
-      "points": 133
+      "points": 134
     },
     {
       "id": 9,
@@ -139,31 +139,31 @@ const SQUAD_DATA = {
           "id": 1,
           "name": "tagoras5268",
           "rank": 1,
-          "points": 592
+          "points": 602
         },
         {
           "id": 2,
           "name": "Gargolaa6235",
           "rank": 2,
-          "points": 342
+          "points": 350
         },
         {
           "id": 3,
           "name": "Andrei2589",
           "rank": 3,
-          "points": 316
+          "points": 318
         },
         {
           "id": 4,
           "name": "Kairos5404",
           "rank": 4,
-          "points": 204
+          "points": 208
         },
         {
           "id": 5,
           "name": "ESPECTRO5118",
           "rank": 5,
-          "points": 181
+          "points": 187
         },
         {
           "id": 6,
@@ -181,7 +181,7 @@ const SQUAD_DATA = {
           "id": 8,
           "name": "ArgonautaElite1",
           "rank": 8,
-          "points": 133
+          "points": 134
         },
         {
           "id": 9,
@@ -391,9 +391,17 @@ const SQUAD_DATA = {
     {
       "name": "Andrei2589",
       "bestRank": 3,
-      "careerPoints": 853,
-      "matchesPlayed": 188,
+      "careerPoints": 855,
+      "matchesPlayed": 189,
       "recentMatches": [
+        {
+          "at": "2026-12-07T05:06:47.956Z",
+          "seasonId": 2,
+          "points": 2,
+          "matchId": "a02ef34a002e5731",
+          "modo": "ffa",
+          "result": null
+        },
         {
           "at": "2026-12-07T04:48:19.343Z",
           "seasonId": 2,
@@ -1902,13 +1910,13 @@ const SQUAD_DATA = {
       "bySeason": [
         {
           "seasonId": 2,
-          "points": 316,
+          "points": 318,
           "rank": 3,
-          "matches": 62,
+          "matches": 63,
           "bestGame": 10,
-          "avgPoints": 5.1,
-          "avgMatches": 62,
-          "matchesPerWeek": 6.5,
+          "avgPoints": 5,
+          "avgMatches": 63,
+          "matchesPerWeek": 6.6,
           "wins": 0,
           "teamMatches": 0
         },
@@ -3189,9 +3197,17 @@ const SQUAD_DATA = {
     {
       "name": "ArgonautaElite1",
       "bestRank": 8,
-      "careerPoints": 212,
-      "matchesPlayed": 90,
+      "careerPoints": 213,
+      "matchesPlayed": 91,
       "recentMatches": [
+        {
+          "at": "2026-12-07T05:06:47.956Z",
+          "seasonId": 2,
+          "points": 1,
+          "matchId": "a02ef34a002e5731",
+          "modo": "ffa",
+          "result": null
+        },
         {
           "at": "2026-12-07T04:48:19.343Z",
           "seasonId": 2,
@@ -3916,13 +3932,13 @@ const SQUAD_DATA = {
       "bySeason": [
         {
           "seasonId": 2,
-          "points": 133,
+          "points": 134,
           "rank": 8,
-          "matches": 48,
+          "matches": 49,
           "bestGame": 8,
           "avgPoints": 2.7,
-          "avgMatches": 47,
-          "matchesPerWeek": 5,
+          "avgMatches": 48,
+          "matchesPerWeek": 5.1,
           "wins": 1,
           "teamMatches": 1
         },
@@ -4017,9 +4033,17 @@ const SQUAD_DATA = {
     {
       "name": "ESPECTRO5118",
       "bestRank": 5,
-      "careerPoints": 511,
-      "matchesPlayed": 148,
+      "careerPoints": 517,
+      "matchesPlayed": 149,
       "recentMatches": [
+        {
+          "at": "2026-12-07T05:06:47.956Z",
+          "seasonId": 2,
+          "points": 6,
+          "matchId": "a02ef34a002e5731",
+          "modo": "ffa",
+          "result": null
+        },
         {
           "at": "2026-12-07T04:48:19.343Z",
           "seasonId": 2,
@@ -5208,13 +5232,13 @@ const SQUAD_DATA = {
       "bySeason": [
         {
           "seasonId": 2,
-          "points": 181,
+          "points": 187,
           "rank": 5,
-          "matches": 51,
+          "matches": 52,
           "bestGame": 10,
-          "avgPoints": 3.6,
-          "avgMatches": 48,
-          "matchesPerWeek": 5.3,
+          "avgPoints": 3.7,
+          "avgMatches": 49,
+          "matchesPerWeek": 5.4,
           "wins": 1,
           "teamMatches": 2
         },
@@ -5235,9 +5259,17 @@ const SQUAD_DATA = {
     {
       "name": "Gargolaa6235",
       "bestRank": 2,
-      "careerPoints": 990,
-      "matchesPlayed": 157,
+      "careerPoints": 998,
+      "matchesPlayed": 158,
       "recentMatches": [
+        {
+          "at": "2026-12-07T05:06:47.956Z",
+          "seasonId": 2,
+          "points": 8,
+          "matchId": "a02ef34a002e5731",
+          "modo": "ffa",
+          "result": null
+        },
         {
           "at": "2026-12-07T04:48:19.343Z",
           "seasonId": 2,
@@ -6498,13 +6530,13 @@ const SQUAD_DATA = {
       "bySeason": [
         {
           "seasonId": 2,
-          "points": 342,
+          "points": 350,
           "rank": 2,
-          "matches": 47,
+          "matches": 48,
           "bestGame": 10,
           "avgPoints": 7.4,
-          "avgMatches": 45,
-          "matchesPerWeek": 4.9,
+          "avgMatches": 46,
+          "matchesPerWeek": 5,
           "wins": 2,
           "teamMatches": 2
         },
@@ -6721,9 +6753,17 @@ const SQUAD_DATA = {
     {
       "name": "Kairos5404",
       "bestRank": 4,
-      "careerPoints": 676,
-      "matchesPlayed": 156,
+      "careerPoints": 680,
+      "matchesPlayed": 157,
       "recentMatches": [
+        {
+          "at": "2026-12-07T05:06:47.956Z",
+          "seasonId": 2,
+          "points": 4,
+          "matchId": "a02ef34a002e5731",
+          "modo": "ffa",
+          "result": null
+        },
         {
           "at": "2026-12-07T04:48:19.343Z",
           "seasonId": 2,
@@ -7976,13 +8016,13 @@ const SQUAD_DATA = {
       "bySeason": [
         {
           "seasonId": 2,
-          "points": 204,
+          "points": 208,
           "rank": 4,
-          "matches": 42,
+          "matches": 43,
           "bestGame": 10,
-          "avgPoints": 5.1,
-          "avgMatches": 39,
-          "matchesPerWeek": 4.4,
+          "avgPoints": 5,
+          "avgMatches": 40,
+          "matchesPerWeek": 4.5,
           "wins": 0,
           "teamMatches": 2
         },
@@ -8913,9 +8953,17 @@ const SQUAD_DATA = {
     {
       "name": "tagoras5268",
       "bestRank": 1,
-      "careerPoints": 1540,
-      "matchesPlayed": 207,
+      "careerPoints": 1550,
+      "matchesPlayed": 208,
       "recentMatches": [
+        {
+          "at": "2026-12-07T05:06:47.956Z",
+          "seasonId": 2,
+          "points": 10,
+          "matchId": "a02ef34a002e5731",
+          "modo": "ffa",
+          "result": null
+        },
         {
           "at": "2026-12-07T04:48:19.343Z",
           "seasonId": 2,
@@ -10576,13 +10624,13 @@ const SQUAD_DATA = {
       "bySeason": [
         {
           "seasonId": 2,
-          "points": 592,
+          "points": 602,
           "rank": 1,
-          "matches": 72,
+          "matches": 73,
           "bestGame": 10,
           "avgPoints": 8.4,
-          "avgMatches": 69,
-          "matchesPerWeek": 7.5,
+          "avgMatches": 70,
+          "matchesPerWeek": 7.6,
           "wins": 2,
           "teamMatches": 2
         },
