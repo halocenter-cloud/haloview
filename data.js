@@ -2,7 +2,7 @@
  * Datos del ranking — generado por HaloBackend (no editar a mano).
  */
 const SQUAD_DATA = {
-  "lastUpdated": "2026-12-30T03:19:24.250Z",
+  "lastUpdated": "2026-12-30T17:48:36.823Z",
   "activeSeasonId": 2,
   "season": "Temporada 2 — desde 1 oct 2026",
   "players": [
@@ -3550,7 +3550,7 @@ const SQUAD_DATA = {
           "bestGame": 10,
           "avgPoints": 6.3,
           "avgMatches": 43,
-          "matchesPerWeek": 3.7,
+          "matchesPerWeek": 3.6,
           "wins": 0,
           "teamMatches": 2
         },
@@ -4714,7 +4714,7 @@ const SQUAD_DATA = {
           "bestGame": 8,
           "avgPoints": 2.7,
           "avgMatches": 74,
-          "matchesPerWeek": 6.1,
+          "matchesPerWeek": 6,
           "wins": 2,
           "teamMatches": 4
         },
@@ -6190,7 +6190,7 @@ const SQUAD_DATA = {
           "bestGame": 10,
           "avgPoints": 3.7,
           "avgMatches": 70,
-          "matchesPerWeek": 5.8,
+          "matchesPerWeek": 5.7,
           "wins": 1,
           "teamMatches": 2
         },
@@ -7760,7 +7760,7 @@ const SQUAD_DATA = {
           "bestGame": 10,
           "avgPoints": 7,
           "avgMatches": 77,
-          "matchesPerWeek": 6.4,
+          "matchesPerWeek": 6.3,
           "wins": 4,
           "teamMatches": 5
         },
@@ -10780,7 +10780,7 @@ const SQUAD_DATA = {
           "bestGame": 10,
           "avgPoints": 3.7,
           "avgMatches": 64,
-          "matchesPerWeek": 5.4,
+          "matchesPerWeek": 5.3,
           "wins": 3,
           "teamMatches": 4
         },
@@ -12830,7 +12830,7 @@ const SQUAD_DATA = {
           "bestGame": 10,
           "avgPoints": 8.4,
           "avgMatches": 110,
-          "matchesPerWeek": 9.1,
+          "matchesPerWeek": 9,
           "wins": 3,
           "teamMatches": 5
         },
