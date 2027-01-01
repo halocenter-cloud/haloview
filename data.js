@@ -2,138 +2,267 @@
  * Datos del ranking — generado por HaloBackend (no editar a mano).
  */
 const SQUAD_DATA = {
-  "lastUpdated": "2026-12-30T17:48:36.823Z",
-  "activeSeasonId": 2,
-  "season": "Temporada 2 — desde 1 oct 2026",
+  "lastUpdated": "2027-01-01T05:00:01.172Z",
+  "activeSeasonId": 3,
+  "season": "Temporada 3 — desde 1 ene 2027",
   "players": [
     {
       "id": 1,
-      "name": "tagoras5268",
+      "name": "Andrei2589",
       "rank": 1,
-      "points": 941
+      "points": 0
     },
     {
       "id": 2,
-      "name": "Gargolaa6235",
-      "rank": 2,
-      "points": 560
+      "name": "Andrey2k94",
+      "rank": 1,
+      "points": 0
     },
     {
       "id": 3,
-      "name": "Andrei2589",
-      "rank": 3,
-      "points": 526
+      "name": "Anzelot 5737",
+      "rank": 1,
+      "points": 0
     },
     {
       "id": 4,
-      "name": "Kairos5404",
-      "rank": 4,
-      "points": 478
+      "name": "ArgonautaElite1",
+      "rank": 1,
+      "points": 0
     },
     {
       "id": 5,
-      "name": "Andrey2k94",
-      "rank": 5,
-      "points": 279
+      "name": "AsturiA4395",
+      "rank": 1,
+      "points": 0
     },
     {
       "id": 6,
       "name": "ESPECTRO5118",
-      "rank": 6,
-      "points": 269
+      "rank": 1,
+      "points": 0
     },
     {
       "id": 7,
-      "name": "Palitha96xD",
-      "rank": 7,
-      "points": 252
+      "name": "Gargolaa6235",
+      "rank": 1,
+      "points": 0
     },
     {
       "id": 8,
-      "name": "ArgonautaElite1",
-      "rank": 8,
-      "points": 209
+      "name": "Jhonnynk1706",
+      "rank": 1,
+      "points": 0
     },
     {
       "id": 9,
-      "name": "Jhonnynk1706",
-      "rank": 9,
-      "points": 84
+      "name": "JOSEMAGUZMO4346",
+      "rank": 1,
+      "points": 0
     },
     {
       "id": 10,
-      "name": "Vellega",
-      "rank": 10,
-      "points": 40
+      "name": "Kairos5404",
+      "rank": 1,
+      "points": 0
     },
     {
       "id": 11,
-      "name": "Maximo10101331",
-      "rank": 11,
-      "points": 20
+      "name": "KHKgolber",
+      "rank": 1,
+      "points": 0
     },
     {
       "id": 12,
-      "name": "JOSEMAGUZMO4346",
-      "rank": 12,
-      "points": 17
+      "name": "Mariana",
+      "rank": 1,
+      "points": 0
     },
     {
       "id": 13,
-      "name": "Anzelot 5737",
-      "rank": 13,
-      "points": 4
+      "name": "Maximo10101331",
+      "rank": 1,
+      "points": 0
     },
     {
       "id": 14,
-      "name": "AsturiA4395",
-      "rank": 14,
+      "name": "Palitha96xD",
+      "rank": 1,
       "points": 0
     },
     {
       "id": 15,
-      "name": "KHKgolber",
-      "rank": 14,
+      "name": "tagoras5268",
+      "rank": 1,
       "points": 0
     },
     {
       "id": 16,
-      "name": "Mariana",
-      "rank": 14,
+      "name": "TAILONG0108R",
+      "rank": 1,
       "points": 0
     },
     {
       "id": 17,
-      "name": "TAILONG0108R",
-      "rank": 14,
+      "name": "Tony91653",
+      "rank": 1,
       "points": 0
     },
     {
       "id": 18,
-      "name": "Tony91653",
-      "rank": 14,
+      "name": "Vellega",
+      "rank": 1,
       "points": 0
     },
     {
       "id": 19,
       "name": "Wikzork26",
-      "rank": 14,
+      "rank": 1,
       "points": 0
     },
     {
       "id": 20,
       "name": "xTOXXIIx",
-      "rank": 14,
+      "rank": 1,
       "points": 0
     }
   ],
   "seasons": [
     {
-      "id": 2,
-      "label": "Temporada 2 — desde 1 oct 2026",
+      "id": 3,
+      "label": "Temporada 3 — desde 1 ene 2027",
       "active": true,
-      "fechaInicio": "2026-10-01T05:00:01.200Z",
+      "fechaInicio": "2027-01-01T05:00:01.009Z",
       "fechaFin": null,
+      "players": [
+        {
+          "id": 1,
+          "name": "Andrei2589",
+          "rank": 1,
+          "points": 0
+        },
+        {
+          "id": 2,
+          "name": "Andrey2k94",
+          "rank": 1,
+          "points": 0
+        },
+        {
+          "id": 3,
+          "name": "Anzelot 5737",
+          "rank": 1,
+          "points": 0
+        },
+        {
+          "id": 4,
+          "name": "ArgonautaElite1",
+          "rank": 1,
+          "points": 0
+        },
+        {
+          "id": 5,
+          "name": "AsturiA4395",
+          "rank": 1,
+          "points": 0
+        },
+        {
+          "id": 6,
+          "name": "ESPECTRO5118",
+          "rank": 1,
+          "points": 0
+        },
+        {
+          "id": 7,
+          "name": "Gargolaa6235",
+          "rank": 1,
+          "points": 0
+        },
+        {
+          "id": 8,
+          "name": "Jhonnynk1706",
+          "rank": 1,
+          "points": 0
+        },
+        {
+          "id": 9,
+          "name": "JOSEMAGUZMO4346",
+          "rank": 1,
+          "points": 0
+        },
+        {
+          "id": 10,
+          "name": "Kairos5404",
+          "rank": 1,
+          "points": 0
+        },
+        {
+          "id": 11,
+          "name": "KHKgolber",
+          "rank": 1,
+          "points": 0
+        },
+        {
+          "id": 12,
+          "name": "Mariana",
+          "rank": 1,
+          "points": 0
+        },
+        {
+          "id": 13,
+          "name": "Maximo10101331",
+          "rank": 1,
+          "points": 0
+        },
+        {
+          "id": 14,
+          "name": "Palitha96xD",
+          "rank": 1,
+          "points": 0
+        },
+        {
+          "id": 15,
+          "name": "tagoras5268",
+          "rank": 1,
+          "points": 0
+        },
+        {
+          "id": 16,
+          "name": "TAILONG0108R",
+          "rank": 1,
+          "points": 0
+        },
+        {
+          "id": 17,
+          "name": "Tony91653",
+          "rank": 1,
+          "points": 0
+        },
+        {
+          "id": 18,
+          "name": "Vellega",
+          "rank": 1,
+          "points": 0
+        },
+        {
+          "id": 19,
+          "name": "Wikzork26",
+          "rank": 1,
+          "points": 0
+        },
+        {
+          "id": 20,
+          "name": "xTOXXIIx",
+          "rank": 1,
+          "points": 0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "label": "Temporada 2 — 1 oct 2026 → 1 ene 2027",
+      "active": false,
+      "fechaInicio": "2026-10-01T05:00:01.200Z",
+      "fechaFin": "2027-01-01T05:00:01.009Z",
       "players": [
         {
           "id": 1,
@@ -390,7 +519,7 @@ const SQUAD_DATA = {
   "profiles": [
     {
       "name": "Andrei2589",
-      "bestRank": 3,
+      "bestRank": 1,
       "careerPoints": 1063,
       "matchesPlayed": 234,
       "recentMatches": [
@@ -2269,6 +2398,18 @@ const SQUAD_DATA = {
       ],
       "bySeason": [
         {
+          "seasonId": 3,
+          "points": 0,
+          "rank": 1,
+          "matches": 0,
+          "bestGame": null,
+          "avgPoints": null,
+          "avgMatches": 0,
+          "matchesPerWeek": 0,
+          "wins": 0,
+          "teamMatches": 0
+        },
+        {
           "seasonId": 2,
           "points": 526,
           "rank": 3,
@@ -2276,7 +2417,7 @@ const SQUAD_DATA = {
           "bestGame": 10,
           "avgPoints": 5,
           "avgMatches": 104,
-          "matchesPerWeek": 8.4,
+          "matchesPerWeek": 8.2,
           "wins": 1,
           "teamMatches": 3
         },
@@ -2296,7 +2437,7 @@ const SQUAD_DATA = {
     },
     {
       "name": "Andrey2k94",
-      "bestRank": 4,
+      "bestRank": 1,
       "careerPoints": 803,
       "matchesPlayed": 155,
       "recentMatches": [
@@ -3543,6 +3684,18 @@ const SQUAD_DATA = {
       ],
       "bySeason": [
         {
+          "seasonId": 3,
+          "points": 0,
+          "rank": 1,
+          "matches": 0,
+          "bestGame": null,
+          "avgPoints": null,
+          "avgMatches": 0,
+          "matchesPerWeek": 0,
+          "wins": 0,
+          "teamMatches": 0
+        },
+        {
           "seasonId": 2,
           "points": 279,
           "rank": 5,
@@ -3570,7 +3723,7 @@ const SQUAD_DATA = {
     },
     {
       "name": "Anzelot 5737",
-      "bestRank": 9,
+      "bestRank": 1,
       "careerPoints": 52,
       "matchesPlayed": 17,
       "recentMatches": [
@@ -3713,6 +3866,18 @@ const SQUAD_DATA = {
       ],
       "bySeason": [
         {
+          "seasonId": 3,
+          "points": 0,
+          "rank": 1,
+          "matches": 0,
+          "bestGame": null,
+          "avgPoints": null,
+          "avgMatches": 0,
+          "matchesPerWeek": 0,
+          "wins": 0,
+          "teamMatches": 0
+        },
+        {
           "seasonId": 2,
           "points": 4,
           "rank": 13,
@@ -3740,7 +3905,7 @@ const SQUAD_DATA = {
     },
     {
       "name": "ArgonautaElite1",
-      "bestRank": 8,
+      "bestRank": 1,
       "careerPoints": 288,
       "matchesPlayed": 120,
       "recentMatches": [
@@ -4707,6 +4872,18 @@ const SQUAD_DATA = {
       ],
       "bySeason": [
         {
+          "seasonId": 3,
+          "points": 0,
+          "rank": 1,
+          "matches": 0,
+          "bestGame": null,
+          "avgPoints": null,
+          "avgMatches": 0,
+          "matchesPerWeek": 0,
+          "wins": 0,
+          "teamMatches": 0
+        },
+        {
           "seasonId": 2,
           "points": 209,
           "rank": 8,
@@ -4714,7 +4891,7 @@ const SQUAD_DATA = {
           "bestGame": 8,
           "avgPoints": 2.7,
           "avgMatches": 74,
-          "matchesPerWeek": 6,
+          "matchesPerWeek": 5.9,
           "wins": 2,
           "teamMatches": 4
         },
@@ -4734,7 +4911,7 @@ const SQUAD_DATA = {
     },
     {
       "name": "AsturiA4395",
-      "bestRank": 13,
+      "bestRank": 1,
       "careerPoints": 5,
       "matchesPlayed": 5,
       "recentMatches": [
@@ -4781,6 +4958,18 @@ const SQUAD_DATA = {
       ],
       "bySeason": [
         {
+          "seasonId": 3,
+          "points": 0,
+          "rank": 1,
+          "matches": 0,
+          "bestGame": null,
+          "avgPoints": null,
+          "avgMatches": 0,
+          "matchesPerWeek": 0,
+          "wins": 0,
+          "teamMatches": 0
+        },
+        {
           "seasonId": 2,
           "points": 0,
           "rank": 14,
@@ -4808,7 +4997,7 @@ const SQUAD_DATA = {
     },
     {
       "name": "ESPECTRO5118",
-      "bestRank": 6,
+      "bestRank": 1,
       "careerPoints": 599,
       "matchesPlayed": 171,
       "recentMatches": [
@@ -6183,6 +6372,18 @@ const SQUAD_DATA = {
       ],
       "bySeason": [
         {
+          "seasonId": 3,
+          "points": 0,
+          "rank": 1,
+          "matches": 0,
+          "bestGame": null,
+          "avgPoints": null,
+          "avgMatches": 0,
+          "matchesPerWeek": 0,
+          "wins": 0,
+          "teamMatches": 0
+        },
+        {
           "seasonId": 2,
           "points": 269,
           "rank": 6,
@@ -6190,7 +6391,7 @@ const SQUAD_DATA = {
           "bestGame": 10,
           "avgPoints": 3.7,
           "avgMatches": 70,
-          "matchesPerWeek": 5.7,
+          "matchesPerWeek": 5.6,
           "wins": 1,
           "teamMatches": 2
         },
@@ -6210,7 +6411,7 @@ const SQUAD_DATA = {
     },
     {
       "name": "Gargolaa6235",
-      "bestRank": 2,
+      "bestRank": 1,
       "careerPoints": 1208,
       "matchesPlayed": 192,
       "recentMatches": [
@@ -7753,6 +7954,18 @@ const SQUAD_DATA = {
       ],
       "bySeason": [
         {
+          "seasonId": 3,
+          "points": 0,
+          "rank": 1,
+          "matches": 0,
+          "bestGame": null,
+          "avgPoints": null,
+          "avgMatches": 0,
+          "matchesPerWeek": 0,
+          "wins": 0,
+          "teamMatches": 0
+        },
+        {
           "seasonId": 2,
           "points": 560,
           "rank": 2,
@@ -7760,7 +7973,7 @@ const SQUAD_DATA = {
           "bestGame": 10,
           "avgPoints": 7,
           "avgMatches": 77,
-          "matchesPerWeek": 6.3,
+          "matchesPerWeek": 6.2,
           "wins": 4,
           "teamMatches": 5
         },
@@ -7780,7 +7993,7 @@ const SQUAD_DATA = {
     },
     {
       "name": "Jhonnynk1706",
-      "bestRank": 9,
+      "bestRank": 1,
       "careerPoints": 84,
       "matchesPlayed": 16,
       "recentMatches": [
@@ -7915,6 +8128,18 @@ const SQUAD_DATA = {
       ],
       "bySeason": [
         {
+          "seasonId": 3,
+          "points": 0,
+          "rank": 1,
+          "matches": 0,
+          "bestGame": null,
+          "avgPoints": null,
+          "avgMatches": 0,
+          "matchesPerWeek": 0,
+          "wins": 0,
+          "teamMatches": 0
+        },
+        {
           "seasonId": 2,
           "points": 84,
           "rank": 9,
@@ -7942,7 +8167,7 @@ const SQUAD_DATA = {
     },
     {
       "name": "JOSEMAGUZMO4346",
-      "bestRank": 11,
+      "bestRank": 1,
       "careerPoints": 31,
       "matchesPlayed": 8,
       "recentMatches": [
@@ -8013,6 +8238,18 @@ const SQUAD_DATA = {
       ],
       "bySeason": [
         {
+          "seasonId": 3,
+          "points": 0,
+          "rank": 1,
+          "matches": 0,
+          "bestGame": null,
+          "avgPoints": null,
+          "avgMatches": 0,
+          "matchesPerWeek": 0,
+          "wins": 0,
+          "teamMatches": 0
+        },
+        {
           "seasonId": 2,
           "points": 17,
           "rank": 12,
@@ -8040,7 +8277,7 @@ const SQUAD_DATA = {
     },
     {
       "name": "Kairos5404",
-      "bestRank": 4,
+      "bestRank": 1,
       "careerPoints": 950,
       "matchesPlayed": 198,
       "recentMatches": [
@@ -9631,6 +9868,18 @@ const SQUAD_DATA = {
       ],
       "bySeason": [
         {
+          "seasonId": 3,
+          "points": 0,
+          "rank": 1,
+          "matches": 0,
+          "bestGame": null,
+          "avgPoints": null,
+          "avgMatches": 0,
+          "matchesPerWeek": 0,
+          "wins": 0,
+          "teamMatches": 0
+        },
+        {
           "seasonId": 2,
           "points": 478,
           "rank": 4,
@@ -9638,7 +9887,7 @@ const SQUAD_DATA = {
           "bestGame": 10,
           "avgPoints": 5.9,
           "avgMatches": 77,
-          "matchesPerWeek": 6.5,
+          "matchesPerWeek": 6.4,
           "wins": 2,
           "teamMatches": 5
         },
@@ -9658,11 +9907,23 @@ const SQUAD_DATA = {
     },
     {
       "name": "KHKgolber",
-      "bestRank": 14,
+      "bestRank": 1,
       "careerPoints": 0,
       "matchesPlayed": 0,
       "recentMatches": [],
       "bySeason": [
+        {
+          "seasonId": 3,
+          "points": 0,
+          "rank": 1,
+          "matches": 0,
+          "bestGame": null,
+          "avgPoints": null,
+          "avgMatches": 0,
+          "matchesPerWeek": 0,
+          "wins": 0,
+          "teamMatches": 0
+        },
         {
           "seasonId": 2,
           "points": 0,
@@ -9691,11 +9952,23 @@ const SQUAD_DATA = {
     },
     {
       "name": "Mariana",
-      "bestRank": 14,
+      "bestRank": 1,
       "careerPoints": 0,
       "matchesPlayed": 0,
       "recentMatches": [],
       "bySeason": [
+        {
+          "seasonId": 3,
+          "points": 0,
+          "rank": 1,
+          "matches": 0,
+          "bestGame": null,
+          "avgPoints": null,
+          "avgMatches": 0,
+          "matchesPerWeek": 0,
+          "wins": 0,
+          "teamMatches": 0
+        },
         {
           "seasonId": 2,
           "points": 0,
@@ -9724,7 +9997,7 @@ const SQUAD_DATA = {
     },
     {
       "name": "Maximo10101331",
-      "bestRank": 11,
+      "bestRank": 1,
       "careerPoints": 26,
       "matchesPlayed": 14,
       "recentMatches": [
@@ -9843,6 +10116,18 @@ const SQUAD_DATA = {
       ],
       "bySeason": [
         {
+          "seasonId": 3,
+          "points": 0,
+          "rank": 1,
+          "matches": 0,
+          "bestGame": null,
+          "avgPoints": null,
+          "avgMatches": 0,
+          "matchesPerWeek": 0,
+          "wins": 0,
+          "teamMatches": 0
+        },
+        {
           "seasonId": 2,
           "points": 20,
           "rank": 11,
@@ -9850,7 +10135,7 @@ const SQUAD_DATA = {
           "bestGame": 6,
           "avgPoints": 1.8,
           "avgMatches": 11,
-          "matchesPerWeek": 0.9,
+          "matchesPerWeek": 0.8,
           "wins": 0,
           "teamMatches": 0
         },
@@ -9870,7 +10155,7 @@ const SQUAD_DATA = {
     },
     {
       "name": "Palitha96xD",
-      "bestRank": 7,
+      "bestRank": 1,
       "careerPoints": 402,
       "matchesPlayed": 112,
       "recentMatches": [
@@ -10772,6 +11057,18 @@ const SQUAD_DATA = {
         }
       ],
       "bySeason": [
+        {
+          "seasonId": 3,
+          "points": 0,
+          "rank": 1,
+          "matches": 0,
+          "bestGame": null,
+          "avgPoints": null,
+          "avgMatches": 0,
+          "matchesPerWeek": 0,
+          "wins": 0,
+          "teamMatches": 0
+        },
         {
           "seasonId": 2,
           "points": 252,
@@ -12823,6 +13120,18 @@ const SQUAD_DATA = {
       ],
       "bySeason": [
         {
+          "seasonId": 3,
+          "points": 0,
+          "rank": 1,
+          "matches": 0,
+          "bestGame": null,
+          "avgPoints": null,
+          "avgMatches": 0,
+          "matchesPerWeek": 0,
+          "wins": 0,
+          "teamMatches": 0
+        },
+        {
           "seasonId": 2,
           "points": 941,
           "rank": 1,
@@ -12830,7 +13139,7 @@ const SQUAD_DATA = {
           "bestGame": 10,
           "avgPoints": 8.4,
           "avgMatches": 110,
-          "matchesPerWeek": 9,
+          "matchesPerWeek": 8.9,
           "wins": 3,
           "teamMatches": 5
         },
@@ -12850,11 +13159,23 @@ const SQUAD_DATA = {
     },
     {
       "name": "TAILONG0108R",
-      "bestRank": 14,
+      "bestRank": 1,
       "careerPoints": 0,
       "matchesPlayed": 0,
       "recentMatches": [],
       "bySeason": [
+        {
+          "seasonId": 3,
+          "points": 0,
+          "rank": 1,
+          "matches": 0,
+          "bestGame": null,
+          "avgPoints": null,
+          "avgMatches": 0,
+          "matchesPerWeek": 0,
+          "wins": 0,
+          "teamMatches": 0
+        },
         {
           "seasonId": 2,
           "points": 0,
@@ -12883,11 +13204,23 @@ const SQUAD_DATA = {
     },
     {
       "name": "Tony91653",
-      "bestRank": 14,
+      "bestRank": 1,
       "careerPoints": 0,
       "matchesPlayed": 0,
       "recentMatches": [],
       "bySeason": [
+        {
+          "seasonId": 3,
+          "points": 0,
+          "rank": 1,
+          "matches": 0,
+          "bestGame": null,
+          "avgPoints": null,
+          "avgMatches": 0,
+          "matchesPerWeek": 0,
+          "wins": 0,
+          "teamMatches": 0
+        },
         {
           "seasonId": 2,
           "points": 0,
@@ -12916,7 +13249,7 @@ const SQUAD_DATA = {
     },
     {
       "name": "Vellega",
-      "bestRank": 10,
+      "bestRank": 1,
       "careerPoints": 69,
       "matchesPlayed": 17,
       "recentMatches": [
@@ -13059,6 +13392,18 @@ const SQUAD_DATA = {
       ],
       "bySeason": [
         {
+          "seasonId": 3,
+          "points": 0,
+          "rank": 1,
+          "matches": 0,
+          "bestGame": null,
+          "avgPoints": null,
+          "avgMatches": 0,
+          "matchesPerWeek": 0,
+          "wins": 0,
+          "teamMatches": 0
+        },
+        {
           "seasonId": 2,
           "points": 40,
           "rank": 10,
@@ -13086,11 +13431,23 @@ const SQUAD_DATA = {
     },
     {
       "name": "Wikzork26",
-      "bestRank": 14,
+      "bestRank": 1,
       "careerPoints": 0,
       "matchesPlayed": 0,
       "recentMatches": [],
       "bySeason": [
+        {
+          "seasonId": 3,
+          "points": 0,
+          "rank": 1,
+          "matches": 0,
+          "bestGame": null,
+          "avgPoints": null,
+          "avgMatches": 0,
+          "matchesPerWeek": 0,
+          "wins": 0,
+          "teamMatches": 0
+        },
         {
           "seasonId": 2,
           "points": 0,
@@ -13119,11 +13476,23 @@ const SQUAD_DATA = {
     },
     {
       "name": "xTOXXIIx",
-      "bestRank": 14,
+      "bestRank": 1,
       "careerPoints": 0,
       "matchesPlayed": 0,
       "recentMatches": [],
       "bySeason": [
+        {
+          "seasonId": 3,
+          "points": 0,
+          "rank": 1,
+          "matches": 0,
+          "bestGame": null,
+          "avgPoints": null,
+          "avgMatches": 0,
+          "matchesPerWeek": 0,
+          "wins": 0,
+          "teamMatches": 0
+        },
         {
           "seasonId": 2,
           "points": 0,
